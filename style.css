@@ -1,0 +1,109 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	padding: 30px;
+	margin: 8px;
+}
+
+.page {
+	margin: 0 auto;
+}
+
+.logo {
+	font-size: 60px;
+	font-family: "Snell Roundhand";
+	font-weight: 500;
+	margin: 40px 0;
+	text-align: center;
+}
+
+.nav-bar {
+	border: 3px solid black;
+	padding: 30px;
+	margin: 0;
+}
+
+.nav-element a {
+	font-family: "Futura";
+	font-size: 30px;
+	text-decoration: none;
+	color: #666;
+	font-weight: bold;
+}
+
+.nav-element a:hover,
+.nav-element a:focus {
+	text-decoration: underline;
+}
+.article {
+	padding: 10px;
+	border-left: 3px solid black;
+	border-bottom: 3px solid black;
+	margin-top: 0;
+}
+
+.article-title {
+	font-size: 30px;
+	font-weight: normal;
+	font-style: italic;
+	text-align: center;
+}
+
+.article-img {
+	display: block;
+	max-height: 250px;
+	margin: 0 auto;
+}
+
+.article-3,
+.article-5 {
+	border-right: 3px solid black;
+}
+
+/* Layout */
+
+.page {
+	display: grid;
+	grid-template-areas:
+		"page-header page-header page-header"
+		"nav-bar     nav-bar     nav-bar"
+		"article-1   article-2   article-3"
+		"article-4   article-5   article-5";
+}
+
+.nav-bar {
+	list-style-type: none;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+}
+
+.page-header {
+	grid-area: page-header;
+}
+
+.nav-bar {
+	grid-area: nav-bar;
+}
+
+.article-1 {
+	grid-area: article-1;
+}
+
+.article-2 {
+	grid-area: article-2;
+}
+
+.article-3 {
+	grid-area: article-3;
+}
+
+.article-4 {
+	grid-area: article-4;
+}
+
+.article-5 {
+	grid-area: article-5;
+}
